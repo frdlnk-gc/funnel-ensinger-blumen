@@ -1,0 +1,131 @@
+{
+ "firma": "Ensinger Blumen GmbH",
+ "firma_genitiv": "der Ensinger Blumen GmbH",
+ "stelle": "Abteilungsleiter Produktion (m/w/d)",
+ "ort": "München",
+ "plz": "81829",
+ "branche": "gartencenter",
+ "arbeitsbereich": "Floristik",
+ "stelle_id": 178,
+ "farbe_primary": "#295F42",
+ "farbe_secondary": "#C8354D",
+ "region_badge": "München & Umgebung",
+ "benefit_top": "Freie Wochenenden",
+ "benefits": [
+  "Freie Wochenenden",
+  "Voll- oder Teilzeit möglich",
+  "Unbefristeter Arbeitsvertrag",
+  "Flexible Arbeitszeiten",
+  "Kein direkter Kundenkontakt",
+  "Flache Hierarchien & freundliches Arbeitsklima",
+  "Interne Karrierechancen",
+  "Getränke-Flatrate",
+  "Ermäßigte Preise für Pflanzen und Gartenprodukte"
+ ],
+ "aufgaben": [
+  "Du leitest und kontrollierst die Produktion in unserer Floristik",
+  "Du führst unser Floristinnen-Team",
+  "Du entwickelst neue Designs und floristische Produkte",
+  "Du organisierst und steuerst die täglichen Produktionsabläufe und sicherst unsere hohen Qualitätsstandards",
+  "Du stimmst dich eng mit Einkauf und Vertrieb ab und optimierst laufend die Prozesse"
+ ],
+ "anforderung": "Du hast eine Ausbildung als Florist/in oder eine vergleichbare Ausbildung, Erfahrung in der Floristik und erste Führungserfahrung. Du arbeitest strukturiert und zuverlässig und bringst Grundkenntnisse im Umgang mit Computern mit.",
+ "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
+ "fachrichtungen": [
+  {
+   "label": "Ausbildung Florist/in",
+   "icon": "💐",
+   "qualifikationen": [
+    {
+     "label": "Mit Führungserfahrung",
+     "icon": "🏅"
+    },
+    {
+     "label": "Erfahren, noch ohne Führung",
+     "icon": "💪"
+    },
+    {
+     "label": "Frisch ausgelernt",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Vergleichbare Ausbildung",
+   "icon": "🌷",
+   "qualifikationen": [
+    {
+     "label": "Mit Führungserfahrung",
+     "icon": "🏅"
+    },
+    {
+     "label": "Erfahren, noch ohne Führung",
+     "icon": "💪"
+    },
+    {
+     "label": "Frisch ausgelernt",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Anderer Bereich",
+   "icon": "🛠️",
+   "qualifikationen": [
+    {
+     "label": "Mit Führungserfahrung",
+     "icon": "🏅"
+    },
+    {
+     "label": "Erfahren ohne Ausbildung",
+     "icon": "💪"
+    },
+    {
+     "label": "Noch keine Berufserfahrung",
+     "icon": "🎒"
+    }
+   ]
+  }
+ ],
+ "fuehrerschein_optionen": [
+  {
+   "label": "Ja, Klasse B",
+   "icon": "🚗"
+  },
+  {
+   "label": "Nein",
+   "icon": "❌"
+  }
+ ],
+ "ueber": {
+  "fakten": [
+   {
+    "zahl": "1956",
+    "label": "gegründet"
+   },
+   {
+    "zahl": "22",
+    "label": "Mitarbeitende"
+   }
+  ],
+  "text": "Die Ensinger Blumen GmbH in München vereint Großhandel, Bouquet-Manufaktur und Floristik – handgefertigte Floristensträuße „Made in Bayern“ als MPS-Florimark-TradeCert-zertifizierter Betrieb. Im Team erwarten dich flache Hierarchien, ein freundliches Arbeitsklima und interne Karrierechancen."
+ },
+ "kunde_tab": "132 Ensinger Blumen",
+ "quelle": "https://ensinger-blumen.green-careers.de",
+ "logo": "logo.png",
+ "karte": {
+  "bild": "img/karte.jpg",
+  "label": "München (81829)"
+ },
+ "hero_bild": "img/f3-gerbera-hero.jpg",
+ "bilder": [
+  "img/f1-team-sonnenblumen.jpg",
+  "img/f2-chef-trauerkranz.jpg",
+  "img/f4-werkstatt-sonnenblumen.jpg",
+  "img/f5-strauss-orange.jpg",
+  "img/f6-strauss-elegance.jpg"
+ ],
+ "meta_geo": [
+  "Birthälmer Str. 14, 81829 München"
+ ]
+}
